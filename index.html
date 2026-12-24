@@ -30,7 +30,7 @@
 <style>
 :root{
   --slate:#16202e; --slate2:#1f2c3d; --sand:#e7d8be; --sand2:#d8c4a0;
-  --coral:#f2754a; --coral2:#ff8b5e; --sage:#7d9b76; --sky:#a9c6d6;
+  --coral:#f2754a; --coral2:#ff8b5e; --sage:#5e7a58; --sky:#a9c6d6;
   --ink:#0e1620; --paper:#fbf7ef; --line:rgba(231,216,190,.18);
 }
 *{margin:0;padding:0;box-sizing:border-box}
@@ -87,14 +87,14 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 .cout{background:rgba(125,155,118,.1);border:1px solid rgba(125,155,118,.25);border-radius:14px;padding:16px;text-align:center}
 .cout .n{font-family:'Inter',system-ui,sans-serif;font-size:1.9rem;color:var(--sage);font-weight:600}
 .cout .l{font-family:'Outfit';font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:var(--sand);margin-top:4px}
-.calc small{display:block;text-align:center;margin-top:16px;color:rgba(231,216,190,.55);font-family:'Outfit';font-size:.78rem}
+.calc small{display:block;text-align:center;margin-top:16px;color:#96948d;font-family:'Outfit';font-size:.78rem}
 
 /* ---- SECTIONS ---- */
 .sec{padding:90px 0}
 .sec-tan{background:var(--paper);color:var(--ink)}
 .sec-tan h2,.sec-tan h3{color:var(--slate)}
 .sec-head{text-align:center;max-width:720px;margin:0 auto 54px}
-.sec-head .kick{font-family:'Outfit';font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--coral);font-weight:600;margin-bottom:12px;display:block}
+.sec-head .kick{font-family:'Outfit';font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:#cc3f0f;font-weight:600;margin-bottom:12px;display:block}#services .sec-head .kick,#results .sec-head .kick{color:#f4642f}
 .sec-head h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:16px}
 .sec-head p{font-family:'Outfit';color:#5a6472;font-size:1.08rem}
 .sec-tan .sec-head p{color:#5a6472}
@@ -169,7 +169,7 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 .ctaband{background:linear-gradient(135deg,var(--coral),var(--coral2));text-align:center;padding:80px 0}
 .ctaband h2{font-size:clamp(2rem,4.5vw,3.2rem);color:#fff;margin-bottom:16px}
 .ctaband p{font-family:'Outfit';color:rgba(255,255,255,.92);font-size:1.2rem;margin-bottom:30px;max-width:600px;margin-left:auto;margin-right:auto}
-.ctaband .btn{background:#fff;color:var(--coral);box-shadow:0 12px 36px rgba(0,0,0,.2)}
+.ctaband .btn{background:#fff;color:#d4410f;box-shadow:0 12px 36px rgba(0,0,0,.2)}
 .ctaband .btn:hover{background:var(--paper)}
 
 /* lead form */
@@ -213,6 +213,15 @@ footer{background:var(--ink);padding:60px 0 30px;border-top:1px solid var(--line
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-R7RKPZ4Z0F"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-R7RKPZ4Z0F');</script>
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/install.js" defer></script>
+<script src="/lead-send.js" defer></script>
+<meta property="og:image" content="https://bouldercoseo.com/og-card.jpg">
+<style>p a:not([class]):not(nav a),li a:not([class]):not(nav a):not(header a):not(footer a):not(:only-child),main li a:not([class]):not(nav a){text-decoration:underline}</style>
+<style>p a[href*="eyetoad.com"]{text-decoration:underline!important}</style>
 </head>
 <body>
 <script type="application/ld+json">
@@ -590,9 +599,9 @@ footer{background:var(--ink);padding:60px 0 30px;border-top:1px solid var(--line
     <h3>Your Boulder Growth Calculator</h3>
     <p class="sub">Drag the slider. See what new customers per week could mean for your revenue.</p>
     <div class="slabel"><span>New customers per week</span><span class="big" id="custVal">5</span></div>
-    <input type="range" id="custSlider" min="1" max="25" value="5" oninput="updateCalc()">
+    <input type="range" id="custSlider" min="1" max="25" value="5" oninput="updateCalc()" aria-label="Custslider">
     <div class="slabel" style="margin-top:24px"><span>Average customer value</span><span class="big" id="valVal">$450</span></div>
-    <input type="range" id="valSlider" min="100" max="5000" step="50" value="450" oninput="updateCalc()">
+    <input type="range" id="valSlider" min="100" max="5000" step="50" value="450" oninput="updateCalc()" aria-label="Valslider">
     <div class="calc-out">
       <div class="cout"><div class="n" id="outMonth">$9,750</div><div class="l">New Revenue / Month</div></div>
       <div class="cout"><div class="n" id="outYear">$117K</div><div class="l">New Revenue / Year</div></div>
@@ -673,7 +682,7 @@ footer{background:var(--ink);padding:60px 0 30px;border-top:1px solid var(--line
         <div class="bar-row"><span class="lbl">Position 1</span><div class="bar-track"><div class="bar-fill" data-w="100" style="background:linear-gradient(90deg,#f2754a,#ff8b5e)">~27%</div></div></div>
         <div class="bar-row"><span class="lbl">Position 2</span><div class="bar-track"><div class="bar-fill" data-w="57" style="background:linear-gradient(90deg,#e0683f,#f2754a)">~15%</div></div></div>
         <div class="bar-row"><span class="lbl">Position 3</span><div class="bar-track"><div class="bar-fill" data-w="40" style="background:linear-gradient(90deg,#c95a37,#e0683f)">~11%</div></div></div>
-        <div class="bar-row"><span class="lbl">Position 4&ndash;5</span><div class="bar-track"><div class="bar-fill" data-w="28" style="background:#7d9b76">~7%</div></div></div>
+        <div class="bar-row"><span class="lbl">Position 4&ndash;5</span><div class="bar-track"><div class="bar-fill" data-w="28" style="background:#5e7a58">~7%</div></div></div>
         <div class="bar-row"><span class="lbl">Page 2+</span><div class="bar-track"><div class="bar-fill" data-w="6" style="background:#5a6472">&lt;2%</div></div></div>
       </div>
       <div class="chartbox reveal">
@@ -697,10 +706,10 @@ footer{background:var(--ink);padding:60px 0 30px;border-top:1px solid var(--line
     <div class="chartbox reveal" style="margin-top:22px">
       <div class="chart-title">Compounding growth: SEO vs. paying for every click</div>
       <div class="chart-sub">Illustrative trajectory &mdash; SEO equity compounds while ad spend resets to zero each month</div>
-      <div class="bar-row"><span class="lbl">Month 1</span><div class="bar-track"><div class="bar-fill" data-w="12" style="background:#7d9b76">SEO</div></div></div>
-      <div class="bar-row"><span class="lbl">Month 3</span><div class="bar-track"><div class="bar-fill" data-w="32" style="background:#7d9b76">SEO</div></div></div>
-      <div class="bar-row"><span class="lbl">Month 6</span><div class="bar-track"><div class="bar-fill" data-w="58" style="background:#7d9b76">SEO</div></div></div>
-      <div class="bar-row"><span class="lbl">Month 12</span><div class="bar-track"><div class="bar-fill" data-w="92" style="background:linear-gradient(90deg,#7d9b76,#9bbd94)">SEO</div></div></div>
+      <div class="bar-row"><span class="lbl">Month 1</span><div class="bar-track"><div class="bar-fill" data-w="12" style="background:#5e7a58">SEO</div></div></div>
+      <div class="bar-row"><span class="lbl">Month 3</span><div class="bar-track"><div class="bar-fill" data-w="32" style="background:#5e7a58">SEO</div></div></div>
+      <div class="bar-row"><span class="lbl">Month 6</span><div class="bar-track"><div class="bar-fill" data-w="58" style="background:#5e7a58">SEO</div></div></div>
+      <div class="bar-row"><span class="lbl">Month 12</span><div class="bar-track"><div class="bar-fill" data-w="92" style="background:linear-gradient(90deg,#5e7a58,#9bbd94)">SEO</div></div></div>
       <div class="bar-row"><span class="lbl">Paid ads</span><div class="bar-track"><div class="bar-fill" data-w="30" style="background:#5a6472">Resets monthly</div></div></div>
     </div>
   </div>
@@ -866,30 +875,30 @@ footer{background:var(--ink);padding:60px 0 30px;border-top:1px solid var(--line
         <input type="hidden" name="_subject" value="New lead — bouldercoseo.com">
         <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_captcha" value="false">
-        <!-- honeypot -->
+        
         <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true"><input type="text" name="_honey" tabindex="-1" autocomplete="off"></div>
         <input type="hidden" name="_jscheck" id="_jscheck" value="">
         <input type="hidden" name="_timecheck" id="_timecheck" value="">
         <div class="formrow">
-          <div class="field"><label>Your Name</label><input type="text" name="name" required></div>
-          <div class="field"><label>Business Name</label><input type="text" name="business" required></div>
+          <div class="field"><label>Your Name</label><input type="text" name="name" required aria-label="Name"></div>
+          <div class="field"><label>Business Name</label><input type="text" name="business" required aria-label="Business"></div>
         </div>
         <div class="formrow">
-          <div class="field"><label>Email</label><input type="email" name="email" required></div>
-          <div class="field"><label>Phone</label><input type="tel" name="phone" id="phone" required></div>
+          <div class="field"><label>Email</label><input type="email" name="email" required aria-label="Email"></div>
+          <div class="field"><label>Phone</label><input type="tel" name="phone" id="phone" required aria-label="Phone"></div>
         </div>
         <div class="formrow">
           <div class="field"><label>New customers wanted per week</label>
-            <select name="customers_goal">
+            <select name="customers_goal" aria-label="Customers goal">
               <option>1&ndash;5</option><option>5&ndash;10</option><option>10&ndash;20</option><option>20+</option><option>As many as possible</option>
             </select></div>
-          <div class="field"><label>Your industry</label><input type="text" name="industry" placeholder="e.g. med spa, roofing, law"></div>
+          <div class="field"><label>Your industry</label><input type="text" name="industry" placeholder="e.g. med spa, roofing, law" aria-label="e.g. med spa, roofing, law"></div>
         </div>
-        <div class="field full" style="margin-bottom:16px"><label>Tell us about your goals</label><textarea name="message" rows="3" placeholder="What does growth look like for you?"></textarea></div>
+        <div class="field full" style="margin-bottom:16px"><label>Tell us about your goals</label><textarea name="message" rows="3" placeholder="What does growth look like for you?" aria-label="What does growth look like for you?"></textarea></div>
         <button type="submit" class="btn" style="width:100%">Get My Free Boulder Growth Plan</button>
         <p id="formMsg" role="status" aria-live="polite" style="text-align:center;color:var(--sand);margin-top:14px;font-weight:600"></p>
         <p style="text-align:center;color:var(--sand);font-size:.82rem;margin-top:14px;font-family:'Outfit'">Or call us: <a href="tel:18004818638">1-800-481-8638</a> &middot; <a href="tel:17202496588">(720) 249-6588</a></p>
-      </form>
+      <p class="form-legal" style="font-size:14px;line-height:1.5;margin:12px 0 0;grid-column:1/-1;flex-basis:100%">By sending this, you agree we may call, text or email you about your request. Reply STOP to any text to opt out. Consent is not a condition of purchase. <a href="/privacy/" style="color:inherit;text-decoration:underline">Privacy policy</a>.</p></form>
     </div>
   </div>
 </section>
@@ -918,7 +927,7 @@ footer{background:var(--ink);padding:60px 0 30px;border-top:1px solid var(--line
         <a href="tel:18004818638">1-800-481-8638</a>
         <a href="tel:17202496588">(720) 249-6588</a>
         <a class="eml" data-a="aW5mbw==" data-b="ZXlldG9hZC5jb20=" href="#contact">Email us</a>
-        <a href="sitemap.html">Sitemap</a>
+        <a href="/sitemap/">Sitemap</a>
       </div>
     </div>
     <div class="foot-bottom">
@@ -926,6 +935,7 @@ footer{background:var(--ink);padding:60px 0 30px;border-top:1px solid var(--line
       <p style="margin-top:8px">Boulder CO SEO &middot; Boulder SEO &middot; SEO Boulder &middot; Boulder Advertising Agency &middot; Boulder SEO Company</p>
     </div>
   </div>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/privacy/">Privacy</a> &middot; <a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </footer>
 
 <script>
@@ -1006,7 +1016,7 @@ document.getElementById('leadForm').addEventListener('submit',function(e){
   if(spam.test(form.querySelector('[name=message]').value)){return;}
   var el=document.querySelector('.eml'),addr=atob(el?el.getAttribute('data-a'):'aW5mbw==')+String.fromCharCode(64)+atob(el?el.getAttribute('data-b'):'ZXlldG9hZC5jb20=');
   var btn=form.querySelector('[type=submit]');btn.disabled=true;msg.textContent='Sending...';
-  fetch('https://formsubmit.co/ajax/'+addr,{method:'POST',headers:{Accept:'application/json'},body:new FormData(form)})
+  fetch('https://clients.eyetoad.com/lead/send.php',{method:'POST',headers:{Accept:'application/json'},body:new FormData(form)})
     .then(function(r){return r.json().then(function(j){return r.ok&&j&&String(j.success)==='true';},function(){return false;});})
     .then(function(ok){if(ok){form.reset();msg.textContent="Sent. We'll get back to you shortly.";}else{msg.textContent='That did not go through. Please call 1-800-481-8638.';}btn.disabled=false;})
     .catch(function(){msg.textContent='That did not go through. Please call 1-800-481-8638.';btn.disabled=false;});
